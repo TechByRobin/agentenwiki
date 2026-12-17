@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<base href="../../">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weltmodell – AgentenWiki</title>
+<meta name="description" content="Die innere Vorstellung eines Agenten davon, wie seine Umgebung funktioniert und was seine Handlungen bewirken.">
+<link rel="canonical" href="https://techbyrobin.github.io/agentenwiki/begriffe/weltmodell/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AgentenWiki">
+<meta property="og:title" content="Weltmodell – AgentenWiki">
+<meta property="og:description" content="Die innere Vorstellung eines Agenten davon, wie seine Umgebung funktioniert und was seine Handlungen bewirken.">
+<meta property="og:url" content="https://techbyrobin.github.io/agentenwiki/begriffe/weltmodell/">
+<meta property="og:image" content="https://techbyrobin.github.io/agentenwiki/thumb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AgentenWiki – KI-Agenten einfach erklärt">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Robin Gubela">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Weltmodell", "description": "Die innere Vorstellung eines Agenten davon, wie seine Umgebung funktioniert und was seine Handlungen bewirken.", "url": "https://techbyrobin.github.io/agentenwiki/begriffe/weltmodell/", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "AgentenWiki", "url": "https://techbyrobin.github.io/agentenwiki/"}}</script>
+<link rel="stylesheet" href="assets/app.css">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0e6b4f">
+<script>
+(()=>{try{const t=localStorage.getItem('aw-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}
+const d=document.documentElement.dataset.theme?document.documentElement.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+document.documentElement.classList.toggle('is-dark',d);
+const m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?'#06140f':'#0e6b4f'})();
+</script>
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%230e6b4f%22%2F%3E%3Cg%20transform%3D%22translate%284%204%29%22%3E%3Cpath%20d%3D%22M10.6%2013.2%2019.6%204.6M10.6%2013.2l9.8%204.4M10.6%2013.2%203.6%204.4%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.1%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.55%22%2F%3E%3Cpath%20d%3D%22M10.6%205.8Q11.86%2011.94%2018%2013.2Q11.86%2014.46%2010.6%2020.6Q9.34%2014.46%203.2%2013.2Q9.34%2011.94%2010.6%205.8Z%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2219.6%22%20cy%3D%224.6%22%20r%3D%222.4%22%20fill%3D%22%239fe6c6%22%2F%3E%3Ccircle%20cx%3D%2220.4%22%20cy%3D%2217.6%22%20r%3D%221.9%22%20fill%3D%22%239fe6c6%22%2F%3E%3Ccircle%20cx%3D%223.6%22%20cy%3D%224.4%22%20r%3D%221.6%22%20fill%3D%22%239fe6c6%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#start" aria-label="AgentenWiki Startseite"><i><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M10.6 13.2 19.6 4.6M10.6 13.2l9.8 4.4M10.6 13.2 3.6 4.4" stroke="var(--on-em)" stroke-width="1.1" stroke-linecap="round" opacity=".55"/><path d="M10.6 5.8Q11.86 11.94 18 13.2Q11.86 14.46 10.6 20.6Q9.34 14.46 3.2 13.2Q9.34 11.94 10.6 5.8Z" fill="var(--on-em)"/><circle cx="19.6" cy="4.6" r="2.4" fill="var(--acc)"/><circle cx="20.4" cy="17.6" r="1.9" fill="var(--acc)"/><circle cx="3.6" cy="4.4" r="1.6" fill="var(--acc)"/></svg></i><span class="lgt">Agenten<span>Wiki</span></span></a>
+    <form class="srch" role="search" id="sf">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Suchen" autocomplete="off" aria-label="Begriff suchen">
+      <div class="res" id="res"></div>
+    </form>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="#start" data-v="start">Start</a><a href="#themen" data-v="themen">Bereiche</a><a href="#a-z" data-v="a-z">A–Z</a><a href="#netz" data-v="netz">Wissensnetz</a><a href="#quiz" data-v="quiz">Quiz</a><a href="#zufall">Zufall</a>
+    </nav>
+    <button class="thm" id="thm" type="button" aria-label="Dunkles Design einschalten" title="Hell/Dunkel umschalten"><svg class="i-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.3 8.3 0 0 1 9.4 3.8a8.3 8.3 0 1 0 10.8 10.8z"/></svg><svg class="i-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button>
+  </div>
+</header>
+
+<main>
+<section id="home" hidden><div id="aotd"></div><div id="tiles"></div><div id="ntsvg"></div></section>
+<section id="page"><div class="wrap pg rd"><nav class="crumb" aria-label="Pfad"><a href="#start">Hauptseite</a><span>›</span><a href="#thema-d">Denken</a></nav>
+<article class="art"><header class="hd"><h1 data-rd="hd">Weltmodell</h1><div class="en" data-rd="hd">World Model</div><p class="ld" data-rd="hd">Die innere Vorstellung eines Agenten davon, wie seine Umgebung funktioniert und was seine Handlungen bewirken.</p><button class="rdbtn" type="button" data-rd-act="start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"></path></svg><span>Vorlesen</span><small>ca. 1 Min.</small></button><figure class="anim" aria-label="Animation: So funktioniert Weltmodell"><div class="stage" style="height: 170px;"><svg class="ln" aria-hidden="true"><line x1="130" y1="85" x2="390" y2="85"></line><line x1="390" y1="85" x2="650" y2="85"></line></svg><span class="nd on" data-i="0" style="left: 130px; top: 85px;">Situation</span><span class="nd" data-i="1" style="left: 390px; top: 85px;">Vorhersage</span><span class="nd" data-i="2" style="left: 650px; top: 85px;">Handlung</span><i class="dot" aria-hidden="true" style="left: 130px; top: 56px; opacity: 1;"></i></div><figcaption><p class="cp" aria-live="polite">Der Agent erfasst die aktuelle Situation.</p><div class="ctl"><span class="cnt">1 / 3</span><button type="button" data-a="prev" aria-label="Vorheriger Schritt"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"></path></svg></button><button type="button" data-a="play" aria-label="Abspielen"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5l11 6.5-11 6.5z" fill="currentColor"></path></svg></button><button type="button" data-a="next" aria-label="Nächster Schritt"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg></button></div></figcaption></figure></header><div class="bd"><section><h2>Einfach erklärt</h2><p data-rd="e">Mit einem Weltmodell kann ein Agent vorhersagen: „Wenn ich das tue, passiert vermutlich jenes.“ So lassen sich Handlungen im Kopf durchspielen, bevor sie echte Folgen haben.</p></section>
+<section><h2>Beispiel</h2><div class="ex" data-rd="b">Bevor der Agent eine Datei löscht, sagt er voraus, welche anderen Programme davon betroffen wären.</div></section>
+<section><h2>Mehr erfahren</h2><ul class="mx"><li data-rd="x0">Menschen nutzen ständig Weltmodelle, etwa wenn sie abschätzen, ob ein Glas gleich umfällt.</li><li data-rd="x1">Sprachmodelle haben aus Texten ein ungefähres, aber lückenhaftes Weltmodell gelernt.</li><li data-rd="x2">Ein besseres Weltmodell hilft Agenten, Fehler und Nebenwirkungen zu vermeiden.</li><li data-rd="x3">In der Forschung ist umstritten, wie viel echtes Verständnis in heutigen Modellen steckt.</li><li data-rd="x4">Simulationen und Tests helfen, das Weltmodell eines Agenten zu prüfen.</li></ul></section>
+<section class="pro"><details id="pro"><summary><span class="prok">Für Profis</span></summary><div class="probd"><h3>Definition</h3><p data-rd="p0">Ein Weltmodell ist eine innere Repräsentation, mit der ein Agent vorhersagt, wie sich seine Umgebung entwickelt und wie sie auf seine Aktionen reagiert. Es erlaubt, Handlungen gedanklich durchzuspielen, bevor sie ausgeführt werden. Damit ist es die Grundlage <a href="begriffe/deliberativer-agent/">deliberativer Agenten</a> sowie des modellbasierten <a href="begriffe/reinforcement-learning/">Reinforcement Learning</a>.</p><h3>Funktionsweise</h3><p data-rd="p1">Ha und Schmidhuber (2018) griffen Ideen aus Arbeiten der Jahre 1990 bis 2015 auf: Ein Variational Autoencoder komprimiert jedes Bild der Umgebung, ein rekurrentes Netz lernt unüberwacht, die Zukunft vorherzusagen. Ein kleiner Controller wird per Evolution trainiert. In einem Experiment (VizDoom) ließ sich der Agent sogar vollständig in einer von seinem eigenen Weltmodell erzeugten Umgebung trainieren und das Gelernte dann in die echte Umgebung übertragen. DreamerV3 (Hafner et al., 2025) lernt ein Modell der Umgebung und verbessert sein Verhalten, indem es sich künftige Szenarien vorstellt. Mit einer einzigen Konfiguration übertraf es spezialisierte Verfahren in über 150 Aufgaben und sammelte nach Angaben der Autoren als erster Algorithmus in Minecraft Diamanten ohne menschliche Daten oder Lehrpläne. Bei Sprachmodellen fanden Li et al. (2023), dass ein nur auf Zugfolgen des Spiels Othello trainiertes GPT-Modell eine innere Repräsentation des Spielbretts entwickelt, deren Veränderung die Vorhersagen des Modells beeinflusst.</p><h3>Grenzen</h3><p data-rd="p2">Ob ein Modell wirklich ein zusammenhängendes Weltmodell gelernt hat, ist schwer zu prüfen. Vafa et al. (2024) trainierten Transformer auf Abbiege-Anweisungen von Taxifahrten in New York: Die vorhergesagten Richtungen waren fast immer gültig, doch die aus dem Modell rekonstruierte Straßenkarte hatte mit Manhattan wenig gemein. Solche inkohärenten Weltmodelle machen Systeme anfällig, sobald Aufgaben leicht abgewandelt werden.</p><h3>Praxishinweise</h3><p data-rd="p3">Wichtigen Zustand der Umgebung ausdrücklich speichern, statt sich auf das implizite Wissen des Modells zu verlassen (<a href="begriffe/stateful/">Stateful</a>). Vorhersagen des Agenten mit tatsächlichen Ergebnissen vergleichen. Agenten auch an leicht veränderten Varianten bekannter Aufgaben testen (<a href="begriffe/evals/">Evals</a>).</p><h3>Quellen</h3><ol class="proq"><li>Ha, D., &amp; Schmidhuber, J. (2018). Recurrent world models facilitate policy evolution. In <i>Advances in Neural Information Processing Systems</i> (Bd. 31). <a href="https://doi.org/10.48550/arXiv.1809.01999" target="_blank" rel="noopener">https://doi.org/10.48550/arXiv.1809.01999</a></li><li>Hafner, D., Pasukonis, J., Ba, J., &amp; Lillicrap, T. (2025). Mastering diverse control tasks through world models. <i>Nature</i>, <i>640</i>(8059), 647–653. <a href="https://doi.org/10.1038/s41586-025-08744-2" target="_blank" rel="noopener">https://doi.org/10.1038/s41586-025-08744-2</a></li><li>Li, K., Hopkins, A.&nbsp;K., Bau, D., Viégas, F., Pfister, H., &amp; Wattenberg, M. (2023). <i>Emergent world representations: Exploring a sequence model trained on a synthetic task</i> [Konferenzbeitrag]. International Conference on Learning Representations (ICLR 2023). <a href="https://doi.org/10.48550/arXiv.2210.13382" target="_blank" rel="noopener">https://doi.org/10.48550/arXiv.2210.13382</a></li><li>Vafa, K., Chen, J.&nbsp;Y., Rambachan, A., Kleinberg, J., &amp; Mullainathan, S. (2024). Evaluating the world model implicit in a generative model. In <i>Advances in Neural Information Processing Systems</i> (Bd. 37). <a href="https://doi.org/10.48550/arXiv.2406.03689" target="_blank" rel="noopener">https://doi.org/10.48550/arXiv.2406.03689</a></li></ol><label class="prosw"><input type="checkbox" data-pro=""> Profi-Modus: Diesen Bereich in allen Artikeln automatisch aufklappen</label></div></details></section>
+<section><h2>Siehe auch</h2><div class="chips" data-rd="r"><a class="chip" href="begriffe/planning/">Planning</a><a class="chip" href="begriffe/reasoning/">Reasoning</a><a class="chip" href="begriffe/deliberativer-agent/">Deliberativer Agent</a></div><a class="netlink" href="#netz-weltmodell"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="5.5" cy="6.5" r="2.5"></circle><circle cx="18.5" cy="5.5" r="2.5"></circle><circle cx="12" cy="18" r="2.5"></circle><path d="M8 6.8l8-.9M6.8 8.8l4 6.9M17.4 7.7l-4.2 8"></path></svg>Im Wissensnetz zeigen</a></section>
+<div class="share" data-sid="weltmodell"><span class="shl">Teilen</span><a class="shb" href="https://wa.me/?text=Weltmodell%3A%20Die%20innere%20Vorstellung%20eines%20Agenten%20davon%2C%20wie%20seine%20Umgebung%20funktioniert%20und%20was%20seine%20Handlungen%20bewirken.%0A%0AMehr%20im%20AgentenWiki%3A%20https%3A%2F%2Ftechbyrobin.github.io%2Fagentenwiki%2Fbegriffe%2Fweltmodell%2F" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L3.5 20l1.2-3.7A8.5 8.5 0 1 1 20 11.5z"></path></svg>WhatsApp</a><a class="shb" href="mailto:?subject=AgentenWiki%3A%20Weltmodell&amp;body=Weltmodell%3A%20Die%20innere%20Vorstellung%20eines%20Agenten%20davon%2C%20wie%20seine%20Umgebung%20funktioniert%20und%20was%20seine%20Handlungen%20bewirken.%0A%0AZum%20Artikel%20im%20AgentenWiki%3A%0Ahttps%3A%2F%2Ftechbyrobin.github.io%2Fagentenwiki%2Fbegriffe%2Fweltmodell%2F" target="_blank" rel="noopener" data-mail="weltmodell"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"></rect><path d="M3.5 7l8.5 6 8.5-6"></path></svg>E-Mail</a><p class="shfb" hidden="">Kein E-Mail-Programm geöffnet? <button type="button" data-mailcopy="weltmodell">Text kopieren</button> und in eine neue E-Mail einfügen.</p></div>
+<nav class="pn" aria-label="Blättern"><a href="begriffe/websuche/"><small>← Vorheriger</small><b>Websuche</b></a><a href="begriffe/wissensgraph/"><small>Nächster →</small><b>Wissensgraph</b></a></nav></div></article></div></section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div><b>AgentenWiki</b><p>KI-Agenten einfach erklärt</p></div>
+    <nav aria-label="Fußzeile"><a href="#start">Start</a><a href="#themen">Themenbereiche</a><a href="#a-z">A–Z</a><a href="#netz">Wissensnetz</a><a href="#quiz">Quiz</a><a href="#zufall">Zufälliger Artikel</a></nav>
+    <p class="fcopy">© 2026 Prof. Dr. Robin Gubela – Inhalte lizenziert unter <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" rel="license noopener" target="_blank">CC BY-NC 4.0</a> – <a href="#datenschutzhinweis">Datenschutz und Anbieter</a></p>
+  </div>
+</footer>
+
+<nav class="tabs" aria-label="Navigation">
+  <a href="#start" data-v="start"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="tl" data-t="Start">Start</span></a>
+  <a href="#themen" data-v="themen"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="tl" data-t="Bereiche">Bereiche</span></a>
+  <a href="#a-z" data-v="a-z"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg></span><span class="tl" data-t="A–Z">A–Z</span></a>
+  <a href="#netz" data-v="netz"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="5.5" cy="6.5" r="2.5"/><circle cx="18.5" cy="5.5" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8 6.8l8-.9M6.8 8.8l4 6.9M17.4 7.7l-4.2 8"/></svg></span><span class="tl" data-t="Netz">Netz</span></a>
+  <a href="#quiz" data-v="quiz"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.4c-.6.3-1 .8-1 1.4v.6"/><path d="M12 16.8h.01"/></svg></span><span class="tl" data-t="Quiz">Quiz</span></a>
+</nav>
+
+<script>window.AW_SHARE=a=>'https://techbyrobin.github.io/agentenwiki/begriffe/'+a.id+'/';</script>
+<script>window.AW_START='weltmodell';addEventListener('hashchange',()=>location.replace(document.baseURI.split('#')[0]+location.hash));</script>
+<script src="assets/app.js"></script>
+<script>
+(()=>{const h=document.querySelector('.hero'),n=document.querySelector('.nt');if(!h||!n)return;
+const sync=()=>{n.style.minHeight=innerWidth>=900?h.offsetHeight+'px':''};
+addEventListener('resize',sync);addEventListener('load',sync);sync();})();
+</script>
+<script>
+(()=>{const r=document.documentElement,b=document.getElementById('thm'),mq=matchMedia('(prefers-color-scheme: dark)');if(!b)return;
+const cur=()=>r.dataset.theme?r.dataset.theme==='dark':mq.matches;
+const paint=()=>{const d=cur();r.classList.toggle('is-dark',d);b.setAttribute('aria-label',d?'Helles Design einschalten':'Dunkles Design einschalten');const m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?'#06140f':'#0e6b4f'};
+b.addEventListener('click',()=>{const t=cur()?'light':'dark';r.dataset.theme=t;try{localStorage.setItem('aw-theme',t)}catch(e){}paint()});
+mq.addEventListener('change',paint);paint();})();
+</script>
+</body>
+</html>
