@@ -372,7 +372,7 @@ body.netmode footer{display:none}
 .foot p{font-size:15px;max-width:32em;margin-top:4px}
 .foot nav{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:center}
 .foot a{color:inherit;font-weight:600}
-.ds h2{font-size:20px;font-weight:800;margin:28px 0 6px}.ds p{max-width:42em;margin:0 0 10px}.ds a{color:var(--link)}.ds .ds-stand{color:var(--mute);font-size:14px;margin-top:28px}.foot .fcopy{flex-basis:100%;max-width:none;margin-top:4px;padding-top:16px;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent);font-size:14px;opacity:.85}
+.ds h2{font-size:20px;font-weight:800;margin:28px 0 6px}.ds p{max-width:42em;margin:0 0 10px}.ds a{color:var(--link)}.ub-q{margin:20px 0;padding:14px 18px;border-left:4px solid var(--em-t);background:var(--soft);border-radius:0 14px 14px 0}.ub-q p{margin:0 0 6px;font-size:17px;font-style:italic}.ub-q footer{color:var(--mute);font-size:14px}.ds .ds-stand{color:var(--mute);font-size:14px;margin-top:28px}.foot .fcopy{flex-basis:100%;max-width:none;margin-top:4px;padding-top:16px;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent);font-size:14px;opacity:.85}
 
 
 .ntw{max-width:none;padding:0}

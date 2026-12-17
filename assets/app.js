@@ -1030,6 +1030,12 @@ const quizAct=(b,e)=>{
   }
 };
 
+const ueberHTML=()=>`<div class="wrap pg ds"><nav class="crumb"><a href="#start">Hauptseite</a></nav><h1>Über das AgentenWiki</h1>
+<p>Das AgentenWiki erklärt über 200 Begriffe aus der Welt der KI-Agenten. Jeder Artikel ist dabei in einfacher und verständlicher Sprache verfasst. Der Bereich „Für Profis“ vertieft das Thema mit Definition, Funktionsweise, Grenzen und Praxishinweisen.</p>
+<blockquote class="ub-q"><p>„Über KI-Agenten wird viel geredet und wenig erklärt. Das AgentenWiki ändert das: Begriff für Begriff, in einer Minute verständlich und bei Bedarf mit wissenschaftlicher Tiefe. Denn nur wer KI versteht, kann sie verantwortungsvoll mitgestalten.“</p><footer>Robin Gubela</footer></blockquote>
+<h2>Autor</h2><p><b>Prof. Dr. Robin Gubela</b> ist Professor für Wirtschaftsinformatik mit dem Schwerpunkt Betriebliche Anwendungen, Geschäftsprozesse und Künstliche Intelligenz an der HTW Berlin. Er erforscht, an welchen Stellen von Geschäftsprozessen KI-Agenten und Multi-Agenten-Systeme echten Mehrwert schaffen und welche Governance-Strukturen nötig sind, damit ihr Einsatz verlässlich und verantwortbar ist.</p><p><a href="https://www.htw-berlin.de/hochschule/personen/person/?eid=15012" target="_blank" rel="noopener me">Profil an der HTW Berlin</a> – <a href="https://www.linkedin.com/in/robingubela/" target="_blank" rel="noopener me">LinkedIn</a></p>
+
+<p class="ds-stand">Stand: Dezember 2026</p></div>`;
 const dsHTML=()=>`<div class="wrap pg ds"><nav class="crumb"><a href="#start">Hauptseite</a></nav><h1>Datenschutz und Anbieter</h1>
 <h2>Anbieter und Verantwortlicher</h2><p>Prof. Dr. Robin Gubela<br>Treskowallee 8<br>10318 Berlin<br>E-Mail: <a href="mailto:robin.gubela@htw-berlin.de">robin.gubela@htw-berlin.de</a></p><p>Anbieter nach § 18 Abs. 1 Medienstaatsvertrag und Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO).</p>
 <h2>Das Wichtigste in Kürze</h2><p>Das AgentenWiki setzt keine Cookies, kein Tracking und keine Analysewerkzeuge ein. Es lädt keine Inhalte von fremden Servern. Auch die Schrift ist in die Seite eingebettet. Ich selbst erhebe und speichere keine personenbezogenen Daten.</p>
@@ -1050,6 +1056,7 @@ show.render=h=>{
   if(A[h]){page.innerHTML=art(A[h]);v='';title=A[h].t+' – AgentenWiki';show.last=h}
   else if(h==='themen'){page.innerHTML=themen();v='themen';title='Themenbereiche – AgentenWiki'}
   else if(h==='a-z'){page.innerHTML=az();v='a-z';title='A–Z – AgentenWiki'}
+  else if(h==='ueber'){page.innerHTML=ueberHTML();v='';title='Über das AgentenWiki – AgentenWiki'}
   else if(h==='datenschutzhinweis'){page.innerHTML=dsHTML();v='';title='Datenschutz und Anbieter – AgentenWiki'}
   else if(h==='quiz'){page.innerHTML=quizHTML();v='quiz';title='Quiz – AgentenWiki'}
   else if(h==='netz'||h.startsWith('netz-')){page.innerHTML=netzHTML();v='netz';title='Wissensnetz – AgentenWiki'}

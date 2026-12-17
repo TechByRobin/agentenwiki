@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<base href="../">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Über das AgentenWiki – AgentenWiki</title>
+<meta name="description" content="Über das AgentenWiki und seinen Autor Prof. Dr. Robin Gubela.">
+<link rel="canonical" href="https://techbyrobin.github.io/agentenwiki/ueber/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AgentenWiki">
+<meta property="og:title" content="Über das AgentenWiki – AgentenWiki">
+<meta property="og:description" content="Über das AgentenWiki und seinen Autor Prof. Dr. Robin Gubela.">
+<meta property="og:url" content="https://techbyrobin.github.io/agentenwiki/ueber/">
+<meta property="og:image" content="https://techbyrobin.github.io/agentenwiki/thumb.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AgentenWiki – KI-Agenten einfach erklärt">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Robin Gubela">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "AboutPage", "name": "Über das AgentenWiki", "url": "https://techbyrobin.github.io/agentenwiki/ueber/", "inLanguage": "de", "mainEntity": {"@type": "Person", "name": "Robin Gubela", "honorificPrefix": "Prof. Dr.", "jobTitle": "Professor für Wirtschaftsinformatik mit dem Schwerpunkt Betriebliche Anwendungen, Geschäftsprozesse und Künstliche Intelligenz", "affiliation": {"@type": "CollegeOrUniversity", "name": "Hochschule für Technik und Wirtschaft Berlin"}, "knowsAbout": ["KI-Agenten", "Multi-Agenten-Systeme", "Geschäftsprozesse", "KI-Governance"], "sameAs": ["https://www.htw-berlin.de/hochschule/personen/person/?eid=15012", "https://www.linkedin.com/in/robingubela/"], "url": "https://techbyrobin.github.io/agentenwiki/ueber/"}}</script>
+<link rel="stylesheet" href="assets/app.css">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0e6b4f">
+<script>
+(()=>{try{const t=localStorage.getItem('aw-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}
+const d=document.documentElement.dataset.theme?document.documentElement.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+document.documentElement.classList.toggle('is-dark',d);
+const m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?'#06140f':'#0e6b4f'})();
+</script>
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%228%22%20fill%3D%22%230e6b4f%22%2F%3E%3Cg%20transform%3D%22translate%284%204%29%22%3E%3Cpath%20d%3D%22M10.6%2013.2%2019.6%204.6M10.6%2013.2l9.8%204.4M10.6%2013.2%203.6%204.4%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.1%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.55%22%2F%3E%3Cpath%20d%3D%22M10.6%205.8Q11.86%2011.94%2018%2013.2Q11.86%2014.46%2010.6%2020.6Q9.34%2014.46%203.2%2013.2Q9.34%2011.94%2010.6%205.8Z%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2219.6%22%20cy%3D%224.6%22%20r%3D%222.4%22%20fill%3D%22%239fe6c6%22%2F%3E%3Ccircle%20cx%3D%2220.4%22%20cy%3D%2217.6%22%20r%3D%221.9%22%20fill%3D%22%239fe6c6%22%2F%3E%3Ccircle%20cx%3D%223.6%22%20cy%3D%224.4%22%20r%3D%221.6%22%20fill%3D%22%239fe6c6%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#start" aria-label="AgentenWiki Startseite"><i><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M10.6 13.2 19.6 4.6M10.6 13.2l9.8 4.4M10.6 13.2 3.6 4.4" stroke="var(--on-em)" stroke-width="1.1" stroke-linecap="round" opacity=".55"/><path d="M10.6 5.8Q11.86 11.94 18 13.2Q11.86 14.46 10.6 20.6Q9.34 14.46 3.2 13.2Q9.34 11.94 10.6 5.8Z" fill="var(--on-em)"/><circle cx="19.6" cy="4.6" r="2.4" fill="var(--acc)"/><circle cx="20.4" cy="17.6" r="1.9" fill="var(--acc)"/><circle cx="3.6" cy="4.4" r="1.6" fill="var(--acc)"/></svg></i><span class="lgt">Agenten<span>Wiki</span></span></a>
+    <form class="srch" role="search" id="sf">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Suchen" autocomplete="off" aria-label="Begriff suchen">
+      <div class="res" id="res"></div>
+    </form>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="#start" data-v="start">Start</a><a href="#themen" data-v="themen">Bereiche</a><a href="#a-z" data-v="a-z">A–Z</a><a href="#netz" data-v="netz">Wissensnetz</a><a href="#quiz" data-v="quiz">Quiz</a><a href="#zufall">Zufall</a>
+    </nav>
+    <button class="thm" id="thm" type="button" aria-label="Dunkles Design einschalten" title="Hell/Dunkel umschalten"><svg class="i-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 14.6A8.3 8.3 0 0 1 9.4 3.8a8.3 8.3 0 1 0 10.8 10.8z"/></svg><svg class="i-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg></button>
+  </div>
+</header>
+
+<main>
+<section id="home" hidden><div id="aotd"></div><div id="tiles"></div><div id="ntsvg"></div></section>
+<section id="page"><div class="wrap pg ds"><nav class="crumb"><a href="#start">Hauptseite</a></nav><h1>Über das AgentenWiki</h1>
+<p>Das AgentenWiki erklärt über 200 Begriffe aus der Welt der KI-Agenten. Jeder Artikel ist dabei in einfacher und verständlicher Sprache verfasst. Der Bereich „Für Profis“ vertieft das Thema mit Definition, Funktionsweise, Grenzen und Praxishinweisen.</p>
+<blockquote class="ub-q"><p>„Über KI-Agenten wird viel geredet und wenig erklärt. Das AgentenWiki ändert das: Begriff für Begriff, in einer Minute verständlich und bei Bedarf mit wissenschaftlicher Tiefe. Denn nur wer KI versteht, kann sie verantwortungsvoll mitgestalten.“</p><footer>Robin Gubela</footer></blockquote>
+<h2>Autor</h2><p><b>Prof. Dr. Robin Gubela</b> ist Professor für Wirtschaftsinformatik mit dem Schwerpunkt Betriebliche Anwendungen, Geschäftsprozesse und Künstliche Intelligenz an der HTW Berlin. Er erforscht, an welchen Stellen von Geschäftsprozessen KI-Agenten und Multi-Agenten-Systeme echten Mehrwert schaffen und welche Governance-Strukturen nötig sind, damit ihr Einsatz verlässlich und verantwortbar ist.</p><p><a href="https://www.htw-berlin.de/hochschule/personen/person/?eid=15012" target="_blank" rel="noopener me">Profil an der HTW Berlin</a> – <a href="https://www.linkedin.com/in/robingubela/" target="_blank" rel="noopener me">LinkedIn</a></p>
+
+<p class="ds-stand">Stand: Dezember 2026</p></div></section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div><b>AgentenWiki</b><p>KI-Agenten einfach erklärt</p></div>
+    <nav aria-label="Fußzeile"><a href="#start">Start</a><a href="#themen">Themenbereiche</a><a href="#a-z">A–Z</a><a href="#netz">Wissensnetz</a><a href="#quiz">Quiz</a><a href="#zufall">Zufälliger Artikel</a></nav>
+    <p class="fcopy">© 2026 Prof. Dr. Robin Gubela – Inhalte lizenziert unter <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.de" rel="license noopener" target="_blank">CC BY-NC 4.0</a> – <a href="#ueber">Über das Wiki</a> – <a href="#datenschutzhinweis">Datenschutz und Anbieter</a></p>
+  </div>
+</footer>
+
+<nav class="tabs" aria-label="Navigation">
+  <a href="#start" data-v="start"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg></span><span class="tl" data-t="Start">Start</span></a>
+  <a href="#themen" data-v="themen"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span class="tl" data-t="Bereiche">Bereiche</span></a>
+  <a href="#a-z" data-v="a-z"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M9 6h12M9 12h12M9 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg></span><span class="tl" data-t="A–Z">A–Z</span></a>
+  <a href="#netz" data-v="netz"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="5.5" cy="6.5" r="2.5"/><circle cx="18.5" cy="5.5" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M8 6.8l8-.9M6.8 8.8l4 6.9M17.4 7.7l-4.2 8"/></svg></span><span class="tl" data-t="Netz">Netz</span></a>
+  <a href="#quiz" data-v="quiz"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.4c-.6.3-1 .8-1 1.4v.6"/><path d="M12 16.8h.01"/></svg></span><span class="tl" data-t="Quiz">Quiz</span></a>
+</nav>
+
+<script>window.AW_SHARE=a=>'https://techbyrobin.github.io/agentenwiki/begriffe/'+a.id+'/';</script>
+<script>window.AW_START='ueber';addEventListener('hashchange',()=>location.replace(document.baseURI.split('#')[0]+location.hash));</script>
+<script src="assets/app.js"></script>
+<script>
+(()=>{const h=document.querySelector('.hero'),n=document.querySelector('.nt');if(!h||!n)return;
+const sync=()=>{n.style.minHeight=innerWidth>=900?h.offsetHeight+'px':''};
+addEventListener('resize',sync);addEventListener('load',sync);sync();})();
+</script>
+<script>
+(()=>{const r=document.documentElement,b=document.getElementById('thm'),mq=matchMedia('(prefers-color-scheme: dark)');if(!b)return;
+const cur=()=>r.dataset.theme?r.dataset.theme==='dark':mq.matches;
+const paint=()=>{const d=cur();r.classList.toggle('is-dark',d);b.setAttribute('aria-label',d?'Helles Design einschalten':'Dunkles Design einschalten');const m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?'#06140f':'#0e6b4f'};
+b.addEventListener('click',()=>{const t=cur()?'light':'dark';r.dataset.theme=t;try{localStorage.setItem('aw-theme',t)}catch(e){}paint()});
+mq.addEventListener('change',paint);paint();})();
+</script>
+</body>
+</html>
