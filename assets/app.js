@@ -1031,8 +1031,8 @@ const quizAct=(b,e)=>{
 };
 
 const ueberHTML=()=>`<div class="wrap pg ds"><nav class="crumb"><a href="#start">Hauptseite</a></nav><h1>Über das AgentenWiki</h1>
-<p>Das AgentenWiki erklärt über 200 Begriffe aus der Welt der KI-Agenten. Jeder Artikel ist dabei in einfacher und verständlicher Sprache verfasst. Der Bereich „Für Profis“ vertieft das Thema mit Definition, Funktionsweise, Grenzen und Praxishinweisen.</p>
-<blockquote class="ub-q"><p>„Über KI-Agenten wird viel geredet und wenig erklärt. Das AgentenWiki ändert das: Begriff für Begriff, in einer Minute verständlich und bei Bedarf mit wissenschaftlicher Tiefe. Denn nur wer KI versteht, kann sie verantwortungsvoll mitgestalten.“</p><footer>Robin Gubela</footer></blockquote>
+<h2>Das Wiki</h2><p>Das AgentenWiki erklärt über 200 Begriffe aus der Welt der KI-Agenten. Jeder Artikel ist dabei in einfacher und verständlicher Sprache verfasst. Der Bereich „Für Profis“ vertieft das Thema mit Definition, Funktionsweise, Grenzen und Praxishinweisen.</p>
+<h2>Warum es das Wiki gibt</h2><blockquote class="ub-q"><p>„Über KI-Agenten wird viel geredet und wenig erklärt. Das AgentenWiki ändert das: Begriff für Begriff, in einer Minute verständlich und bei Bedarf mit wissenschaftlicher Tiefe. Denn nur wer KI versteht, kann sie verantwortungsvoll mitgestalten.“</p><footer>Robin Gubela</footer></blockquote>
 <h2>Autor</h2><p><b>Prof. Dr. Robin Gubela</b> ist Professor für Wirtschaftsinformatik mit dem Schwerpunkt Betriebliche Anwendungen, Geschäftsprozesse und Künstliche Intelligenz an der HTW Berlin. Er erforscht, an welchen Stellen von Geschäftsprozessen KI-Agenten und Multi-Agenten-Systeme echten Mehrwert schaffen und welche Governance-Strukturen nötig sind, damit ihr Einsatz verlässlich und verantwortbar ist.</p><p><a href="https://www.htw-berlin.de/hochschule/personen/person/?eid=15012" target="_blank" rel="noopener me">Profil an der HTW Berlin</a> – <a href="https://www.linkedin.com/in/robingubela/" target="_blank" rel="noopener me">LinkedIn</a></p>
 
 <p class="ds-stand">Stand: Dezember 2026</p></div>`;
